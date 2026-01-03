@@ -1,0 +1,13 @@
+{
+    "name": "epusdt/woocommerce-gateway",
+    "description": "WooCommerce USDT Payment Gateway via epusdt",
+    "type": "wordpress-plugin",
+    "autoload": {
+        "psr-4": {
+            "Epusdt\\Woocommerce\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=7.4"
+    }
+}
